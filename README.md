@@ -41,3 +41,8 @@ Olist Brazilian E-Commerce Public Dataset — [Kaggle](https://www.kaggle.com/da
 |------|-------------|
 | `Olist_analysis.sql` | All 8 SQL queries used for analysis |
 | `Olist_dashboard.pdf` | Power BI dashboard export |
+
+
+## Author
+
+**Qurat Ul Ain Tariq**
